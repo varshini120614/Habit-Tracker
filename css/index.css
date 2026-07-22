@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #F9D9DF; /* Pink pastel */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #fff;
+    width: 350px;
+    padding: 35px 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+h2 {
+    font-size: 22px;
+    color: #3A5A40;
+    margin-bottom: 10px;
+}
+
+.form-section input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1.5px solid #A3D3C7;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+
+.form-section input:focus {
+    border-color: #65B5A6;
+}
+
+.right-link {
+    text-align: right;
+    margin-bottom: 12px;
+}
+
+.right-link a {
+    color: #54857B;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.login-btn {
+    background: #A3D3C7;
+    color: #2E4A44;
+}
+
+.register-btn {
+    background: #F3B6BE;
+    color: #5A2A2E;
+}
+
+.divider {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+.divider::before, .divider::after {
+    content: "";
+    height: 1px;
+    width: 40%;
+    background: #bfbfbf;
+    position: absolute;
+    top: 50%;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+.divider span {
+    background: #fff;
+    padding: 0 8px;
+    font-size: 14px;
+    color: #555;
+}

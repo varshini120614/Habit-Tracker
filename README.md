@@ -57,7 +57,42 @@ http://localhost/webtech/
 ```
 
 ---
+## Screenshots
 
+### Login Page
+![](LoginPage.jpg)
+
+### Registration Validation
+![](RegistrationValidation.jpg)
+
+### Registration Successful
+![](RegistrationSuccessful.jpg)
+
+### Registration Error
+![](RegistrationError.jpg)
+
+### Login Successful
+![](LoginSuccessful.jpg)
+
+### Home Page
+![](HabitsHomepage.jpg)
+
+### Home Page (After Adding a Habit)
+![](HabitsHomePage%20(After%20Addition).jpg)
+
+### Add Habit
+![](AddHabit.jpg)
+
+### Analytics Dashboard
+![](Analytics.jpg)
+
+### Habit Progress & Completion
+![](HabitProgressandCompletion.jpg)
+
+### Entry Page
+![](EntryPage.jpg)
+
+---
 
 ## Future Improvements
 
